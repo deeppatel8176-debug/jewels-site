@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { Menu, ShieldCheck, ShoppingBag, User, Video, X } from "lucide-react";
+import { PatelsLogo } from "@/components/PatelsLogo";
 import { useCart } from "@/context/CartContext";
 import { formatINR } from "@/lib/format";
 import type { MetalRate } from "@/types/jewellery";
@@ -55,13 +56,8 @@ export function Navbar({ rates }: { rates: MetalRate[] }) {
             {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
 
-          <Link href="/" className="group flex flex-col">
-            <span className="font-serif text-xl font-semibold tracking-[0.08em] text-[#1C1917] sm:text-2xl">
-              PATEL&apos;S
-            </span>
-            <span className="text-[9px] font-semibold uppercase tracking-[0.28em] text-[#B8860B]">
-              Surat • Est. 1968
-            </span>
+          <Link href="/" className="group flex items-center">
+            <PatelsLogo variant="light" />
           </Link>
         </div>
 

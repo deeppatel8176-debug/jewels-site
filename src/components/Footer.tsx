@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Award, MapPin, Phone, ShieldCheck } from "lucide-react";
+import { PatelsLogo } from "@/components/PatelsLogo";
 
 export function Footer() {
   return (
@@ -8,12 +9,7 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div>
-            <p className="font-serif text-2xl font-semibold tracking-wider text-[#FAF8F5]">
-              PATEL&apos;S
-            </p>
-            <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D4AF37]">
-              Surat Heritage Jewellers • Est. 1968
-            </p>
+            <PatelsLogo variant="dark" />
             <p className="mt-4 text-sm leading-relaxed text-[#FAF8F5]/70">
               Three generations of uncompromising purity, Surat-cut natural diamonds,
               and transparent craftsmanship for India&apos;s finest families.

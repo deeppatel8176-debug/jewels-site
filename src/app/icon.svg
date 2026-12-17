@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6E299"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A6F09"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#1C1917"/>
+  <!-- Outer Diamond/Octagon Crest -->
+  <polygon points="32,6 54,18 58,32 54,46 32,58 10,46 6,32 10,18" stroke="url(#goldGrad)" stroke-width="2" fill="none"/>
+  <polygon points="32,10 50,20 53,32 50,44 32,54 14,44 11,32 14,20" stroke="url(#goldGrad)" stroke-opacity="0.35" stroke-width="1" fill="none"/>
+  <!-- Top Diamond Sparkle -->
+  <polygon points="32,13 34.2,17.5 38.5,19.5 34.2,21.5 32,26 29.8,21.5 25.5,19.5 29.8,17.5" fill="url(#goldGrad)"/>
+  <!-- Heritage Serif P Monogram -->
+  <text x="32" y="45" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="url(#goldGrad)">P</text>
+</svg>
