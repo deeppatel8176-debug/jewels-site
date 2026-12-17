@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="65%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#3A2D1F"/>
+      <stop offset="55%" stop-color="#211A14"/>
+      <stop offset="100%" stop-color="#14110E"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6E299"/>
+      <stop offset="45%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#8A6106"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <circle cx="820" cy="340" r="300" fill="url(#glow)"/>
+  <g stroke="url(#gold)" stroke-opacity="0.22" stroke-width="1">
+    <circle cx="820" cy="340" r="240"/>
+    <circle cx="820" cy="340" r="190" stroke-dasharray="4 8"/>
+  </g>
+  <!-- Royal Heritage Haar Silhouette -->
+  <path d="M620 210 C670 390, 970 390, 1020 210" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M650 230 C700 365, 940 365, 990 230" stroke="url(#gold)" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- Pendant Medallion -->
+  <circle cx="820" cy="388" r="46" fill="#2A1F14" stroke="url(#gold)" stroke-width="4"/>
+  <circle cx="820" cy="388" r="30" fill="none" stroke="url(#gold)" stroke-width="1.5"/>
+  <polygon points="820,364 834,388 820,412 806,388" fill="url(#gold)"/>
+  <!-- Teardrop Gems -->
+  <circle cx="715" cy="338" r="8" fill="#064E3B" stroke="url(#gold)" stroke-width="2"/>
+  <circle cx="765" cy="364" r="9" fill="#064E3B" stroke="url(#gold)" stroke-width="2"/>
+  <circle cx="875" cy="364" r="9" fill="#064E3B" stroke="url(#gold)" stroke-width="2"/>
+  <circle cx="925" cy="338" r="8" fill="#064E3B" stroke="url(#gold)" stroke-width="2"/>
+  <circle cx="820" cy="452" r="10" fill="#F6E299"/>
+</svg>

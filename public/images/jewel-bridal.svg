@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bbg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#EDE4D5"/>
+    </radialGradient>
+    <linearGradient id="bgold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6E299"/>
+      <stop offset="50%" stop-color="#C8961E"/>
+      <stop offset="100%" stop-color="#7E5706"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bbg)"/>
+  <!-- Choker Collar -->
+  <path d="M190 270 Q400 380 610 270" stroke="url(#bgold)" stroke-width="34" stroke-linecap="round"/>
+  <path d="M210 285 Q400 385 590 285" stroke="#FAF8F5" stroke-width="3" stroke-dasharray="14 14"/>
+  <!-- Polki Drops -->
+  <circle cx="280" cy="340" r="16" fill="#FAF8F5" stroke="url(#bgold)" stroke-width="4"/>
+  <circle cx="340" cy="358" r="18" fill="#064E3B" stroke="url(#bgold)" stroke-width="4"/>
+  <circle cx="400" cy="372" r="24" fill="#FAF8F5" stroke="url(#bgold)" stroke-width="5"/>
+  <circle cx="460" cy="358" r="18" fill="#064E3B" stroke="url(#bgold)" stroke-width="4"/>
+  <circle cx="520" cy="340" r="16" fill="#FAF8F5" stroke="url(#bgold)" stroke-width="4"/>
+  <!-- Jhumkas -->
+  <path d="M200 470 L250 470 L265 530 L185 530 Z" fill="url(#bgold)"/>
+  <circle cx="225" cy="445" r="20" fill="#064E3B" stroke="url(#bgold)" stroke-width="4"/>
+  <path d="M550 470 L600 470 L615 530 L535 530 Z" fill="url(#bgold)"/>
+  <circle cx="575" cy="445" r="20" fill="#064E3B" stroke="url(#bgold)" stroke-width="4"/>
+</svg>

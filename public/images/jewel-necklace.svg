@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="gbg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1EBE0"/>
+    </radialGradient>
+    <linearGradient id="gold2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7E4A3"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A6F09"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#gbg)"/>
+  <circle cx="400" cy="400" r="270" stroke="#D4AF37" stroke-opacity="0.18" stroke-width="1.5"/>
+  <path d="M210 220 C260 470, 540 470, 590 220" stroke="url(#gold2)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M245 240 C295 435, 505 435, 555 240" stroke="url(#gold2)" stroke-width="4" stroke-dasharray="10 8"/>
+  <circle cx="400" cy="455" r="56" fill="#FAF8F5" stroke="url(#gold2)" stroke-width="6"/>
+  <circle cx="400" cy="455" r="36" fill="#064E3B" stroke="url(#gold2)" stroke-width="3"/>
+  <polygon points="400,428 416,455 400,482 384,455" fill="url(#gold2)"/>
+  <circle cx="315" cy="410" r="11" fill="url(#gold2)"/>
+  <circle cx="485" cy="410" r="11" fill="url(#gold2)"/>
+  <circle cx="400" cy="530" r="13" fill="url(#gold2)"/>
+</svg>

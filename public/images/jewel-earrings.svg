@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="ebg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1ECE4"/>
+    </radialGradient>
+    <linearGradient id="egold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7E4A3"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A6F09"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#ebg)"/>
+  <!-- Left Stud -->
+  <circle cx="290" cy="390" r="78" fill="#FAF8F5" stroke="url(#egold)" stroke-width="10"/>
+  <circle cx="290" cy="390" r="46" fill="#E0F2FE" stroke="#94A3B8" stroke-width="3"/>
+  <polygon points="290,348 318,390 290,432 262,390" fill="#FFFFFF" fill-opacity="0.85"/>
+  <!-- Right Stud -->
+  <circle cx="510" cy="415" r="78" fill="#FAF8F5" stroke="url(#egold)" stroke-width="10"/>
+  <circle cx="510" cy="415" r="46" fill="#E0F2FE" stroke="#94A3B8" stroke-width="3"/>
+  <polygon points="510,373 538,415 510,457 482,415" fill="#FFFFFF" fill-opacity="0.85"/>
+</svg>

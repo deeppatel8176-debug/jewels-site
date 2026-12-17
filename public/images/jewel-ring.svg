@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="rbg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EFECE6"/>
+    </radialGradient>
+    <linearGradient id="plat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+    <linearGradient id="dia" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#rbg)"/>
+  <circle cx="400" cy="450" r="155" stroke="url(#plat)" stroke-width="26"/>
+  <circle cx="400" cy="450" r="142" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="2"/>
+  <!-- Solitaire Crown -->
+  <polygon points="400,190 465,255 435,315 365,315 335,255" fill="url(#dia)" stroke="#64748B" stroke-width="2.5"/>
+  <polygon points="400,190 432,255 400,315 368,255" fill="#FFFFFF" fill-opacity="0.65"/>
+  <line x1="335" y1="255" x2="465" y2="255" stroke="#94A3B8" stroke-width="2"/>
+  <!-- Sparkles -->
+  <path d="M510 185 L516 205 L536 211 L516 217 L510 237 L504 217 L484 211 L504 205 Z" fill="#D4AF37"/>
+</svg>
