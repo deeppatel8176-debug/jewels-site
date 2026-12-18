@@ -66,7 +66,7 @@ export function ProductDetailView({
   const whatsappNumber =
     process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "919825012345";
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
-    `Namaste Patel's, I am interested in "${product.title}" (${product.purity}, ${formatINR(breakup.totalPrice)}). Please share live photos / certification details.`
+    `Namaste Gunvantlal & Sons, I am interested in "${product.title}" (${product.purity}, ${formatINR(breakup.totalPrice)}). Please share live photos / certification details.`
   )}`;
 
   const handleAddToBag = () => {

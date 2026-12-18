@@ -1,4 +1,4 @@
--- Patel's — Initial Seed Data
+-- Gunvantlal & Sons — Initial Seed Data
 -- Run after schema.sql in Supabase SQL Editor.
 
 INSERT INTO public.metal_rates (metal_key, rate_per_gram, auto_recalculate)

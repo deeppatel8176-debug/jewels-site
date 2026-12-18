@@ -1,6 +1,6 @@
 import React from "react";
 
-export function PatelsLogo({
+export function BrandLogo({
   variant = "light",
 }: {
   variant?: "light" | "dark";
@@ -19,7 +19,7 @@ export function PatelsLogo({
         aria-hidden="true"
       >
         <defs>
-          <linearGradient id="patelsCrestGold" x1="0%" y1="0%" x2="100%" y2="100%">
+          <linearGradient id="crestGold" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stopColor="#F6E299" />
             <stop offset="50%" stopColor="#D4AF37" />
             <stop offset="100%" stopColor="#8A6106" />
@@ -33,20 +33,20 @@ export function PatelsLogo({
         />
         <polygon
           points="32,6 54,18 58,32 54,46 32,58 10,46 6,32 10,18"
-          stroke="url(#patelsCrestGold)"
+          stroke="url(#crestGold)"
           strokeWidth="2"
           fill="none"
         />
         <polygon
           points="32,10 50,20 53,32 50,44 32,54 14,44 11,32 14,20"
-          stroke="url(#patelsCrestGold)"
+          stroke="url(#crestGold)"
           strokeOpacity="0.35"
           strokeWidth="1"
           fill="none"
         />
         <polygon
           points="32,13 34.2,17.5 38.5,19.5 34.2,21.5 32,26 29.8,21.5 25.5,19.5 29.8,17.5"
-          fill="url(#patelsCrestGold)"
+          fill="url(#crestGold)"
         />
         <text
           x="32"
@@ -55,17 +55,17 @@ export function PatelsLogo({
           fontFamily="Georgia, 'Times New Roman', serif"
           fontSize="29"
           fontWeight="700"
-          fill="url(#patelsCrestGold)"
+          fill="url(#crestGold)"
         >
-          P
+          G
         </text>
       </svg>
 
       <div className="flex flex-col">
         <span
-          className={`font-serif text-xl font-semibold tracking-[0.12em] sm:text-2xl ${titleColor}`}
+          className={`font-serif text-lg font-semibold tracking-[0.08em] sm:text-xl ${titleColor}`}
         >
-          PATEL&apos;S
+          GUNVANTLAL &amp; SONS
         </span>
         <span
           className={`text-[9px] font-semibold uppercase tracking-[0.28em] ${subColor}`}

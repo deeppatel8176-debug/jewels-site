@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Award, MapPin, Phone, ShieldCheck } from "lucide-react";
-import { PatelsLogo } from "@/components/PatelsLogo";
+import { BrandLogo } from "@/components/BrandLogo";
 
 export function Footer() {
   return (
@@ -9,7 +9,7 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div>
-            <PatelsLogo variant="dark" />
+            <BrandLogo variant="dark" />
             <p className="mt-4 text-sm leading-relaxed text-[#FAF8F5]/70">
               Three generations of uncompromising purity, Surat-cut natural diamonds,
               and transparent craftsmanship for India&apos;s finest families.
@@ -77,7 +77,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-[#FAF8F5]/50 sm:flex-row">
-          <p>© 2026 Patel&apos;s Jewellers Pvt. Ltd., Surat. All rights reserved.</p>
+          <p>© 2026 Gunvantlal &amp; Sons Jewellers Pvt. Ltd., Surat. All rights reserved.</p>
           <p>Insured Pan-India Delivery • UPI, Cards &amp; Netbanking via Razorpay</p>
         </div>
       </div>

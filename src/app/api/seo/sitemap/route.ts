@@ -3,7 +3,7 @@ import { getCategories, getProducts } from "@/lib/catalog-service";
 
 export async function GET() {
   const baseUrl =
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://patelsjewellers.in";
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://gunvantlalandsons.in";
 
   const [categories, products] = await Promise.all([
     getCategories(),

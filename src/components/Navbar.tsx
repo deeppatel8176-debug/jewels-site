@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { Menu, ShieldCheck, ShoppingBag, User, Video, X } from "lucide-react";
-import { PatelsLogo } from "@/components/PatelsLogo";
+import { BrandLogo } from "@/components/BrandLogo";
 import { useCart } from "@/context/CartContext";
 import { formatINR } from "@/lib/format";
 import type { MetalRate } from "@/types/jewellery";
@@ -57,7 +57,7 @@ export function Navbar({ rates }: { rates: MetalRate[] }) {
           </button>
 
           <Link href="/" className="group flex items-center">
-            <PatelsLogo variant="light" />
+            <BrandLogo variant="light" />
           </Link>
         </div>
 

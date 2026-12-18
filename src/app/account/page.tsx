@@ -44,7 +44,7 @@ export default function AccountPage() {
   useEffect(() => {
     async function loadSession() {
       if (!configured) {
-        setUserEmail("patron-preview@patelsjewellers.in");
+        setUserEmail("patron-preview@gunvantlalandsons.in");
         setOrders(DEMO_ORDERS);
         setLoading(false);
         return;

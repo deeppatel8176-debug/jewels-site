@@ -1,4 +1,4 @@
--- Patel's — Luxury Jewellery Storefront PostgreSQL Schema & RLS
+-- Gunvantlal & Sons — Luxury Jewellery Storefront PostgreSQL Schema & RLS
 -- Run this in Supabase SQL Editor.
 
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";

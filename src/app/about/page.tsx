@@ -12,11 +12,12 @@ export default function AboutPage() {
         Three Generations of Purity &amp; Trust in Surat
       </h1>
       <p className="mt-5 text-base leading-relaxed text-[#1C1917]/80">
-        Founded in 1968 in Surat&apos;s historic goldsmith quarter, Patel&apos;s
-        has grown from a bespoke family atelier into one of Gujarat&apos;s most
-        respected heritage jewellers. What began with a single weighing scale
-        and an unwavering promise of honest gold purity now serves families
-        across India and the global Gujarati diaspora.
+        Founded in 1968 by Shri Gunvantlal Zaveri in Surat&apos;s historic
+        goldsmith quarter, Gunvantlal &amp; Sons has grown from a bespoke family
+        atelier into one of Gujarat&apos;s most respected heritage jewellers.
+        What began with a single weighing scale and an unwavering promise of
+        honest gold purity now serves families across India and the global
+        Gujarati diaspora.
       </p>
 
       <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">

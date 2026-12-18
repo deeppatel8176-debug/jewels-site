@@ -235,7 +235,7 @@ export function CollectionBrowser({
       {/* Header */}
       <div className="border-b border-[#E6DFD3] pb-6">
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#B8860B]">
-          Patel&apos;s Collection
+          Gunvantlal &amp; Sons Collection
         </p>
         <h1 className="mt-1 font-serif text-3xl font-semibold text-[#1C1917] sm:text-5xl">
           {category ? category.name : "All Fine Jewellery"}

@@ -51,7 +51,7 @@ export function VideoCallModal() {
               Private Appointment Requested
             </h3>
             <p className="mt-2 text-sm text-[#1C1917]/75">
-              Thank you, {name}. Our senior gemologist at Patel&apos;s,
+              Thank you, {name}. Our senior gemologist at Gunvantlal &amp; Sons,
               Ghod Dod Road, Surat will reach out on {phone} to confirm your{" "}
               {mode === "video" ? "WhatsApp Video Call" : "Showroom Visit"}.
             </p>

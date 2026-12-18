@@ -88,16 +88,16 @@ export async function POST(req: NextRequest) {
         const resend = new Resend(resendKey);
         const fromEmail =
           process.env.RESEND_FROM_EMAIL ??
-          "Patel's <concierge@patelsjewellers.in>";
+          "Gunvantlal & Sons <concierge@gunvantlalandsons.in>";
         const ownerEmail =
           process.env.OWNER_NOTIFICATION_EMAIL ??
-          "concierge@patelsjewellers.in";
+          "concierge@gunvantlalandsons.in";
 
         await Promise.allSettled([
           resend.emails.send({
             from: fromEmail,
             to: order.customer_email,
-            subject: `Order Confirmed — ${order.order_number} | Patel's, Surat`,
+            subject: `Order Confirmed — ${order.order_number} | Gunvantlal & Sons, Surat`,
             html: `
               <h2>Thank you for your patronage, ${order.customer_name}.</h2>
               <p>Your insured jewellery order <strong>${order.order_number}</strong> has been confirmed.</p>

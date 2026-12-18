@@ -102,7 +102,7 @@ export default function CheckoutPage() {
         key: data.razorpayKeyId,
         amount: Math.round(data.totalAmount * 100),
         currency: "INR",
-        name: "Patel's",
+        name: "Gunvantlal & Sons",
         description: `Order ${data.orderNumber}`,
         order_id: data.razorpayOrderId,
         prefill: {
@@ -137,7 +137,7 @@ export default function CheckoutPage() {
             Order Recorded
           </p>
           <h1 className="mt-2 font-serif text-3xl font-semibold text-[#1C1917]">
-            Thank You for Choosing Patel&apos;s
+            Thank You for Choosing Gunvantlal &amp; Sons
           </h1>
           <p className="mt-3 text-sm text-[#1C1917]/75">
             Order Reference:{" "}

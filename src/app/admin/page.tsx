@@ -86,7 +86,7 @@ export default function AdminDashboardPage() {
             Owner Operations Console
           </p>
           <h1 className="mt-1 font-serif text-3xl font-semibold text-[#1C1917]">
-            Patel&apos;s Admin Dashboard
+            Gunvantlal &amp; Sons Admin Dashboard
           </h1>
         </div>
         <span className="inline-flex items-center gap-1.5 border border-[#064E3B]/30 bg-[#064E3B]/5 px-3 py-1.5 text-xs font-semibold text-[#064E3B]">

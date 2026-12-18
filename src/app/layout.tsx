@@ -24,8 +24,8 @@ const jakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "Patel's | Heritage Jewellers, Surat (Est. 1968)",
-    template: "%s | Patel's",
+    default: "Gunvantlal & Sons | Heritage Jewellers, Surat (Est. 1968)",
+    template: "%s | Gunvantlal & Sons",
   },
   description:
     "BIS 916 HUID hallmarked 22K gold, IGI & GIA certified Surat diamonds, and royal bridal jewellery. Transparent pricing, lifetime exchange & 100% insured transit.",

@@ -13,11 +13,11 @@ const POLICIES: Record<
 > = {
   "lifetime-exchange": {
     title: "Lifetime Exchange & Buyback Policy",
-    subtitle: "Unconditional value protection for every Patel's creation.",
+    subtitle: "Unconditional value protection for every Gunvantlal & Sons creation.",
     sections: [
       {
         heading: "100% Gold Exchange Value",
-        body: "All BIS 916 (22K) and 750 (18K) gold jewellery purchased from Patel's qualifies for 100% exchange value on net gold weight at the prevailing Surat market bullion rate on the day of exchange, with zero melting deductions.",
+        body: "All BIS 916 (22K) and 750 (18K) gold jewellery purchased from Gunvantlal & Sons qualifies for 100% exchange value on net gold weight at the prevailing Surat market bullion rate on the day of exchange, with zero melting deductions.",
       },
       {
         heading: "Diamond & Solitaire Upgrade",
@@ -35,7 +35,7 @@ const POLICIES: Record<
     sections: [
       {
         heading: "Complimentary Pan-India Vault Delivery",
-        body: "Every online order is shipped complimentary via Sequel Logistics or BlueDart Air Vault in tamper-evident security packaging. All shipments are 100% insured by Patel's until signed handover.",
+        body: "Every online order is shipped complimentary via Sequel Logistics or BlueDart Air Vault in tamper-evident security packaging. All shipments are 100% insured by Gunvantlal & Sons until signed handover.",
       },
       {
         heading: "OTP & Government ID Verification",
@@ -57,13 +57,13 @@ const POLICIES: Record<
       },
       {
         heading: "PAN & Payment Security",
-        body: "PAN numbers are masked at rest, and all card/UPI/netbanking transactions are processed directly by PCI-DSS compliant Razorpay servers. Patel's never stores your card or UPI credentials.",
+        body: "PAN numbers are masked at rest, and all card/UPI/netbanking transactions are processed directly by PCI-DSS compliant Razorpay servers. Gunvantlal & Sons never stores your card or UPI credentials.",
       },
     ],
   },
   terms: {
     title: "Terms of Service",
-    subtitle: "Conditions governing purchases from Patel's.",
+    subtitle: "Conditions governing purchases from Gunvantlal & Sons.",
     sections: [
       {
         heading: "Live Bullion Pricing & Weight Tolerance",

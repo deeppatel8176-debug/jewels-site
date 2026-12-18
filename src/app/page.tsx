@@ -62,7 +62,7 @@ export default function HomePage() {
   const testimonials = [
     {
       quote:
-        "We purchased our daughter's entire bridal Rajwadi haar and Polki choker from Patel's. Every gram and diamond carat matched the invoice and IGI certificate to perfection.",
+        "We purchased our daughter's entire bridal Rajwadi haar and Polki choker from Gunvantlal & Sons. Every gram and diamond carat matched the invoice and IGI certificate to perfection.",
       author: "Kajal & Pranav Mehta",
       city: "Surat, Gujarat",
     },
@@ -74,7 +74,7 @@ export default function HomePage() {
     },
     {
       quote:
-        "Their transparent price breakup—showing exact 22K rate, making charges, and 3% GST—is why our family has trusted Patel's for three generations.",
+        "Their transparent price breakup—showing exact 22K rate, making charges, and 3% GST—is why our family has trusted Gunvantlal & Sons for three generations.",
       author: "Bhavna Desai",
       city: "Ahmedabad, Gujarat",
     },
@@ -86,7 +86,7 @@ export default function HomePage() {
       <section className="relative overflow-hidden bg-[#1C1917] text-[#FAF8F5]">
         <img
           src="/images/hero-heritage.jpg"
-          alt="Patel's Heritage 22K Gold Jewellery"
+          alt="Gunvantlal & Sons Heritage 22K Gold Jewellery"
           className="absolute inset-0 h-full w-full object-cover opacity-85"
         />
         <div className="relative mx-auto max-w-7xl px-4 py-24 sm:px-6 sm:py-32 lg:px-8">
