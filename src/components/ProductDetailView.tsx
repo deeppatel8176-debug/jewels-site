@@ -117,7 +117,7 @@ export function ProductDetailView({
       <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
         {/* Left: High-Res Gallery + 360/Video Preview */}
         <div className="lg:col-span-6">
-          <div className="relative aspect-square overflow-hidden border border-[#E6DFD3] bg-[#F7F4EE]">
+          <div className="relative aspect-square overflow-hidden rounded-2xl border border-[#E8E1D5] bg-[#F7F4EE] shadow-luxury">
             {show360Preview ? (
               <div className="flex h-full flex-col items-center justify-center bg-[#1C1917] p-8 text-center text-[#FAF8F5]">
                 <div className="h-48 w-48 animate-spin [animation-duration:12s]">
@@ -313,7 +313,7 @@ export function ProductDetailView({
               <button
                 type="button"
                 onClick={handleAddToBag}
-                className="flex items-center justify-center gap-2 bg-[#1C1917] py-4 text-xs font-semibold uppercase tracking-[0.18em] text-[#FAF8F5] transition hover:bg-[#B8860B]"
+                className="flex items-center justify-center gap-2 rounded-full bg-[#1C1917] py-4 text-xs font-semibold uppercase tracking-[0.18em] text-[#FAF8F5] shadow-sm transition hover:bg-[#B8860B]"
               >
                 <ShoppingBag className="h-4 w-4" />
                 Add to Bag
@@ -321,7 +321,7 @@ export function ProductDetailView({
               <button
                 type="button"
                 onClick={openConsultation}
-                className="flex items-center justify-center gap-2 border border-[#1C1917] bg-white py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#1C1917] transition hover:bg-[#F3EFE8]"
+                className="flex items-center justify-center gap-2 rounded-full border border-[#1C1917] bg-white py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#1C1917] transition hover:bg-[#F3EFE8]"
               >
                 <Video className="h-4 w-4 text-[#B8860B]" />
                 Video Call / Surat Visit
@@ -332,7 +332,7 @@ export function ProductDetailView({
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex w-full items-center justify-center gap-2 border border-[#064E3B]/35 bg-[#064E3B]/5 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-[#064E3B] transition hover:bg-[#064E3B] hover:text-white"
+              className="flex w-full items-center justify-center gap-2 rounded-full border border-[#064E3B]/35 bg-[#064E3B]/5 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-[#064E3B] transition hover:bg-[#064E3B] hover:text-white"
             >
               <MessageCircle className="h-4 w-4" />
               Consult a Jewellery Expert on WhatsApp

@@ -274,7 +274,7 @@ export function CollectionBrowser({
             onChange={(e) =>
               setSortBy(e.target.value as "featured" | "price-asc" | "price-desc")
             }
-            className="border border-[#E6DFD3] bg-white px-3 py-2 text-xs font-medium outline-none focus:border-[#B8860B]"
+            className="rounded-full border border-[#E8E1D5] bg-white px-4 py-2 text-xs font-medium outline-none focus:border-[#B8860B]"
           >
             <option value="featured">Curated Featured</option>
             <option value="price-asc">Price: Low to High</option>
@@ -285,7 +285,7 @@ export function CollectionBrowser({
 
       {/* Grid + Sidebar */}
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-4">
-        <aside className="hidden lg:block">{filterPanel}</aside>
+        <aside className="hidden h-fit rounded-2xl border border-[#E8E1D5] bg-white p-5 shadow-luxury lg:block">{filterPanel}</aside>
 
         <div className="lg:col-span-3">
           {filtered.length === 0 ? (

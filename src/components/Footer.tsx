@@ -4,8 +4,8 @@ import { BrandLogo } from "@/components/BrandLogo";
 
 export function Footer() {
   return (
-    <footer className="border-t border-[#E6DFD3] bg-[#1C1917] text-[#FAF8F5]">
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+    <footer className="border-t border-[#D4AF37]/20 bg-[#16120F] text-[#FAF8F5]">
+      <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div>
@@ -15,10 +15,10 @@ export function Footer() {
               and transparent craftsmanship for India&apos;s finest families.
             </p>
             <div className="mt-5 flex flex-wrap gap-2">
-              <span className="inline-flex items-center gap-1 border border-[#D4AF37]/40 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#D4AF37]">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#D4AF37]/35 bg-white/5 px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#D4AF37]">
                 <ShieldCheck className="h-3 w-3" /> BIS 916 HUID
               </span>
-              <span className="inline-flex items-center gap-1 border border-[#D4AF37]/40 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#D4AF37]">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#D4AF37]/35 bg-white/5 px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#D4AF37]">
                 <Award className="h-3 w-3" /> IGI &amp; GIA
               </span>
             </div>
@@ -30,11 +30,11 @@ export function Footer() {
               Collections
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm text-[#FAF8F5]/75">
-              <li><Link href="/collections/gold" className="hover:text-[#D4AF37]">22K Heritage Gold</Link></li>
-              <li><Link href="/collections/diamond" className="hover:text-[#D4AF37]">IGI &amp; GIA Diamonds</Link></li>
-              <li><Link href="/collections/bridal" className="hover:text-[#D4AF37]">Royal Bridal Trousseau</Link></li>
-              <li><Link href="/collections/daily-wear" className="hover:text-[#D4AF37]">Daily Wear Minimal</Link></li>
-              <li><Link href="/collections/silver-gifting" className="hover:text-[#D4AF37]">925 Silver &amp; Gifting</Link></li>
+              <li><Link href="/collections/gold" className="transition hover:text-[#D4AF37]">22K Heritage Gold</Link></li>
+              <li><Link href="/collections/diamond" className="transition hover:text-[#D4AF37]">IGI &amp; GIA Diamonds</Link></li>
+              <li><Link href="/collections/bridal" className="transition hover:text-[#D4AF37]">Royal Bridal Trousseau</Link></li>
+              <li><Link href="/collections/daily-wear" className="transition hover:text-[#D4AF37]">Daily Wear Minimal</Link></li>
+              <li><Link href="/collections/silver-gifting" className="transition hover:text-[#D4AF37]">925 Silver &amp; Gifting</Link></li>
             </ul>
           </div>
 
@@ -44,12 +44,12 @@ export function Footer() {
               Client Care &amp; Policies
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm text-[#FAF8F5]/75">
-              <li><Link href="/policies/lifetime-exchange" className="hover:text-[#D4AF37]">Lifetime Exchange &amp; Buyback</Link></li>
-              <li><Link href="/policies/insured-shipping" className="hover:text-[#D4AF37]">Insured Shipping &amp; Transit</Link></li>
-              <li><Link href="/policies/privacy" className="hover:text-[#D4AF37]">Privacy Policy</Link></li>
-              <li><Link href="/policies/terms" className="hover:text-[#D4AF37]">Terms of Service</Link></li>
-              <li><Link href="/about" className="hover:text-[#D4AF37]">Our Surat Heritage</Link></li>
-              <li><Link href="/admin" className="hover:text-[#D4AF37]">Owner Admin Portal</Link></li>
+              <li><Link href="/policies/lifetime-exchange" className="transition hover:text-[#D4AF37]">Lifetime Exchange &amp; Buyback</Link></li>
+              <li><Link href="/policies/insured-shipping" className="transition hover:text-[#D4AF37]">Insured Shipping &amp; Transit</Link></li>
+              <li><Link href="/policies/privacy" className="transition hover:text-[#D4AF37]">Privacy Policy</Link></li>
+              <li><Link href="/policies/terms" className="transition hover:text-[#D4AF37]">Terms of Service</Link></li>
+              <li><Link href="/about" className="transition hover:text-[#D4AF37]">Our Surat Heritage</Link></li>
+              <li><Link href="/admin" className="transition hover:text-[#D4AF37]">Owner Admin Portal</Link></li>
             </ul>
           </div>
 

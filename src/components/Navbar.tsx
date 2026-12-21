@@ -25,20 +25,21 @@ export function Navbar({ rates }: { rates: MetalRate[] }) {
   ];
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[#E6DFD3] bg-[#FAF8F5]/95 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-[#E8E1D5]/80 bg-[#FAF8F5]/90 backdrop-blur-xl">
       {/* Live Bullion Rate & Trust Bar */}
-      <div className="bg-[#1C1917] px-4 py-1.5 text-[11px] text-[#FAF8F5]/90">
+      <div className="bg-gradient-to-r from-[#181411] via-[#241C16] to-[#181411] px-4 py-2 text-[11px] text-[#FAF8F5]/90">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-2 font-medium tracking-wide">
+          <div className="flex items-center gap-2 font-medium tracking-wide tabular-nums">
+            <span className="inline-flex h-2 w-2 rounded-full bg-[#D4AF37] animate-pulse" />
             <ShieldCheck className="h-3.5 w-3.5 text-[#D4AF37]" />
             <span>
-              Surat Live Rate: 24K {formatINR(gold24)}/g • 22K {formatINR(gold22)}/g • 18K{" "}
+              Surat Live Rate: <strong className="text-[#F6E299]">24K {formatINR(gold24)}/g</strong> • 22K {formatINR(gold22)}/g • 18K{" "}
               {formatINR(gold18)}/g • Silver {formatINR(silver)}/g
             </span>
           </div>
-          <div className="hidden items-center gap-4 text-[10px] uppercase tracking-[0.16em] text-[#D4AF37] md:flex">
+          <div className="hidden items-center gap-4 text-[10px] font-medium uppercase tracking-[0.18em] text-[#D4AF37]/90 md:flex">
             <span>BIS 916 HUID Hallmarked</span>
-            <span>•</span>
+            <span className="text-white/25">•</span>
             <span>100% Insured Vault Transit</span>
           </div>
         </div>
@@ -50,7 +51,7 @@ export function Navbar({ rates }: { rates: MetalRate[] }) {
           <button
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="rounded p-1.5 text-[#1C1917] lg:hidden"
+            className="rounded-full p-2 text-[#1C1917] transition hover:bg-[#F3EFE8] lg:hidden"
             aria-label="Toggle navigation"
           >
             {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -61,12 +62,12 @@ export function Navbar({ rates }: { rates: MetalRate[] }) {
           </Link>
         </div>
 
-        <nav className="hidden items-center gap-8 xl:gap-10 lg:flex">
+        <nav className="hidden items-center gap-8 xl:gap-11 lg:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="whitespace-nowrap text-xs font-medium uppercase tracking-[0.16em] text-[#1C1917]/80 transition hover:text-[#B8860B]"
+              className="relative whitespace-nowrap py-1 text-xs font-semibold uppercase tracking-[0.16em] text-[#1C1917]/80 transition hover:text-[#1C1917] after:absolute after:bottom-0 after:left-0 after:h-[1.5px] after:w-0 after:bg-[#B8860B] after:transition-all after:duration-300 hover:after:w-full"
             >
               {link.label}
             </Link>
@@ -77,7 +78,7 @@ export function Navbar({ rates }: { rates: MetalRate[] }) {
           <button
             type="button"
             onClick={openConsultation}
-            className="hidden items-center gap-1.5 whitespace-nowrap border border-[#B8860B]/50 px-3 py-2 text-[11px] font-semibold uppercase tracking-wider text-[#1C1917] transition hover:border-[#B8860B] hover:bg-[#B8860B]/10 sm:inline-flex"
+            className="hidden items-center gap-2 whitespace-nowrap rounded-full border border-[#B8860B]/40 bg-white/70 px-4 py-2 text-[11px] font-semibold uppercase tracking-wider text-[#1C1917] shadow-xs transition hover:border-[#B8860B] hover:bg-[#B8860B]/10 sm:inline-flex"
           >
             <Video className="h-3.5 w-3.5 text-[#B8860B]" />
             Book Visit
@@ -85,22 +86,22 @@ export function Navbar({ rates }: { rates: MetalRate[] }) {
 
           <Link
             href="/account"
-            className="rounded-full p-2 text-[#1C1917]/80 transition hover:bg-[#F3EFE8] hover:text-[#B8860B]"
+            className="rounded-full border border-transparent p-2.5 text-[#1C1917]/80 transition hover:border-[#E8E1D5] hover:bg-white hover:text-[#B8860B]"
             aria-label="Customer Account"
             title="Customer Account"
           >
-            <User className="h-5 w-5" />
+            <User className="h-4.5 w-4.5" />
           </Link>
 
           <button
             type="button"
             onClick={openDrawer}
-            className="relative flex items-center gap-1.5 rounded-full bg-[#1C1917] px-3.5 py-2 text-xs font-semibold text-[#FAF8F5] transition hover:bg-[#B8860B]"
+            className="relative flex items-center gap-2 rounded-full bg-[#1C1917] px-4 py-2.5 text-xs font-semibold text-[#FAF8F5] shadow-sm transition hover:bg-[#B8860B]"
             aria-label="Open Jewellery Bag"
           >
             <ShoppingBag className="h-4 w-4" />
             <span className="hidden sm:inline">Bag</span>
-            <span className="ml-0.5 inline-flex h-4 min-w-4 items-center justify-center rounded-full bg-[#D4AF37] px-1 text-[10px] font-bold text-[#1C1917]">
+            <span className="inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-[#D4AF37] px-1.5 text-[10px] font-bold text-[#1C1917]">
               {totalItems}
             </span>
           </button>
@@ -109,8 +110,8 @@ export function Navbar({ rates }: { rates: MetalRate[] }) {
 
       {/* Mobile Nav Drawer */}
       {mobileMenuOpen && (
-        <div className="border-t border-[#E6DFD3] bg-[#FAF8F5] px-4 py-4 lg:hidden">
-          <div className="flex flex-col space-y-3">
+        <div className="border-t border-[#E8E1D5] bg-[#FAF8F5] px-4 py-5 lg:hidden">
+          <div className="flex flex-col space-y-3.5">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
