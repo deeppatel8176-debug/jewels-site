@@ -57,6 +57,36 @@ body {
   box-shadow: 0 20px 45px -12px rgba(28, 25, 23, 0.14), 0 4px 16px -4px rgba(184, 134, 11, 0.12);
 }
 
+@keyframes logoReveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes goldLineExpand {
+  0% {
+    width: 0;
+    opacity: 0;
+  }
+  100% {
+    width: 96px;
+    opacity: 1;
+  }
+}
+
+.animate-logo-reveal {
+  animation: logoReveal 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-gold-line {
+  animation: goldLineExpand 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards;
+}
+
 /* Custom subtle scrollbars */
 ::-webkit-scrollbar {
   width: 6px;

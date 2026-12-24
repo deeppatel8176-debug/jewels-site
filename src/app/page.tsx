@@ -4,6 +4,7 @@ import { ArrowRight, MapPin } from "lucide-react";
 import { getCategories, getLiveMetalRates, getProducts } from "@/lib/catalog-service";
 import { ProductCard } from "@/components/ProductCard";
 import { BookConsultationButton } from "@/components/BookConsultationButton";
+import { LuxuryIntroSplash } from "@/components/LuxuryIntroSplash";
 
 async function FeaturedProductsSection() {
   const [products, rates] = await Promise.all([
@@ -51,6 +52,7 @@ async function CategoriesSection() {
 export default function HomePage() {
   return (
     <div className="flex flex-col">
+      <LuxuryIntroSplash />
       {/* 1. Quiet Luxury Hero */}
       <section className="relative overflow-hidden bg-[#14100D] text-[#FAF8F5]">
         <img
